@@ -3,36 +3,56 @@ This addon contains most functions or features that do not need their own addon.
 
 ## GL Smoke Anti-Bounce
 This feature makes grenade launched smoke shells less bouncy, to enable it or disable it simply navigate to the addon options as shown in the picture below:
-### Feature's Addon Options
+
+**Feature's Addon Options**
+
 ![GL Smoke Anti-Bounce](https://github.com/user-attachments/assets/b03ec70e-1f46-4815-9e73-0d6111f474a1)
 
 ## Comparing addon options
 This feature allows the logged in admin or anyone based on the setting to run a comparison between the `cba_settings.sqf` file present in the mission pbo and the master settings present in the addon to detect if the mission maker has made any changes as shown in the pictures below. The `cba_settings.sqf` file must indicate its end by a comment `// END OF AET FILE`. This is done to allow the use of `#include` below that comment for the `AET_settings.sqf` from our standardized files.
-### Feature's Addon Options
+
+**Feature's Addon Options**
+
 ![Compare Addon Options](https://github.com/user-attachments/assets/de8f076f-25da-49b5-928e-ca86a0ef00b7)
-### Compare Addon Options Action
+
+**Compare Addon Options Action**
+
 ![Compare Addon Options Action](https://github.com/user-attachments/assets/c3fca2c6-a4fc-4444-acbe-61807f7e2fb6)
-### Compare Addon Options Result
+
+**Compare Addon Options Result**
+
 ![Compare Addon Options Result](https://github.com/user-attachments/assets/f56400f4-779f-407c-a9c4-d1cc134c8cbb)
 
 ## Dynamic Groups
 This feature allows the enabling and disabling of the Arma 3 dynamic groups menu, also known as the U menu or squad menu.
-### Feature's Addon Option
+
+**Feature's Addon Option**
+
 ![Dynamic Groups](https://github.com/user-attachments/assets/d451d8e8-fd40-4437-a4c3-6287cc2edcc5)
-### Squad Menu
+
+**Squad Menu**
+
 ![Squad Menu](https://github.com/user-attachments/assets/e662959a-ea8f-47db-971b-62859f420fa8)
+
 ## Disabling AI by layer
-### Description
+**Description**
+
 The function `AET_common_fnc_disableLayerAI` is used to disable certain AI behaviors for all units in a layer. The function has a similar effect to the [disableAI](https://community.bistudio.com/wiki/disableAI) command, the key differences being is that the function executes the command on every unit in the layer on all connected clients in case the unit changes locality which can happen when headless clients are in use. Ensure that the function is called on the server.
 
-### Syntax
+**Syntax**
+
 [layerName, AIfeature] AET_common_fnc_disableLayerAI
-### Parameters
+
+**Parameters**
+
 * **layerName:** String - Exact name of the layer that contains the AI units.
 * **AIfeature:** String - AI feature to disable.
-### Return
+
+**Return**
+
 Nothing
-### Examples
+
+**Examples**
 ```sqf
 ["Ambush Layer", "PATH"] call AET_common_fnc_disableAILayer;
 ```
@@ -41,17 +61,24 @@ Nothing
 ```
 
 ## Enabling AI by layer
-### Description
+**Description**
+
 The function `AET_common_fnc_enableLayerAI` is used to enable certain AI behaviors for all units in a layer. The function has a similar effect to the [enableAI](https://community.bistudio.com/wiki/enableAI) command, the key differences being is that the function executes the command on every unit in the layer on all connected clients in case the unit changes locality which can happen when headless clients are in use. Ensure that the function is called on the server.
 
-### Syntax
+**Description**
+
 [layerName, AIfeature] AET_common_fnc_enableLayerAI
-### Parameters
+**Parameters**
+
 * **layerName:** String - Exact name of the layer that contains the AI units.
 * **AIfeature:** String - AI feature to enable.
-### Return
+
+**Return**
+
 Nothing
-### Examples
+
+**Examples**
+
 ```sqf
 ["Ambush Layer", "PATH"] call AET_common_fnc_enableAILayer;
 ```
@@ -59,17 +86,24 @@ Nothing
 ["Layer 1", "TARGET"] call AET_common_fnc_enableLayerAI;
 ```
 ## Locking AI seats
-### Description
+**Description**
 The function `AET_common_fnc_lockAISeats` is used to change the lock state of seats occupied by AI in a given vehicle. The function has a similar effect to the [lockDriver](https://community.bistudio.com/wiki/lockDriver), [lockCargo](https://community.bistudio.com/wiki/lockCargo), [lockTurret](https://community.bistudio.com/wiki/lockTurret) commands.
 
-### Syntax
+**Syntax**
+
 [vehicle, lockState] AET_common_fnc_lockAISeats
-### Parameters
+
+**Parameters**
+
 * **vehicle:** Object - The vehicle that this function will be applied to.
 * **lockState:** Boolean - The lock state to be applied. [Optional - default: true]
-### Return
+
+**Return**
+
 Nothing
-### Examples
+
+**Examples**
+
 ```sqf
 [AET_HELI_1, true] call AET_common_fnc_lockAISeats;
 ```
@@ -79,18 +113,25 @@ Nothing
 ## Guided Airstrike
 The function `HR_fnc_LGAirstrike` is used to airstrike a given list of targets, dropping one laser guided bomb of the chosen type at each of them.
 
-### Syntax
+**Description**
+
 [targets, bombType, side, trackTarget, egress, planeType] HR_fnc_LGAirstrike
-### Parameters
+
+**Parameters**
+
 * **targets:** Array - Objects / Positions that the airstrike is called on.
 * **bombType:** String - Bomb type ("HE", "Cluster", "AT"). [Optional - default: "HE"]
 * **side:** Side - Side of the spawned airstrike plane.[Optional - default: west]
 * **trackTarget:** Boolean - Should. the airstrike plane track target? (first target passed) [Optional - default: false]
 * **egress:**  Number- Egress angle of the airstrike plane. [Optional - default: random 360]
 * **planeType:** String - Class name of the airstrike plane to be spawned. [Optional - default: "B_Plane_CAS_01_dynamicLoadout_F"]
-### Return
+
+**Return**
+
 Nothing
-### Examples
+
+**Examples**
+
 ```sqf
 [[_obj1, _obj2, [0, 0, 10]], "HE", independent, false, 0] spawn HR_fnc_LGAirstrike;
 ```
@@ -98,18 +139,24 @@ Nothing
 [[_obj1, _obj2, [0, 0, 10]], "HE", independent, false, 0, "B_Plane_CAS_01_dynamicLoadout_F"] spawn HR_fnc_LGAirstrike;
 ```
 ## Setting player faces
-### Description
+**Description**
 The function `AET_common_fnc_setFaces` is used to force player faces to one of the provided options. If the player profile face is not in the list of provided faces then a face from the provided list will be picked at random and assigned to the player. This face will remain even after a respawn. The function has a similar effect to the [setFace](https://community.bistudio.com/wiki/setFace) commands. Ensure that the function is called in the `onPlayerRespawn.sqf` file unless you have a different special use for it and know what you're doing.
 
-### Syntax
+**Description**
+
 [unit, faces] AET_common_fnc_setFaces
-### Parameters
+**Parameters**
+
 * **unit:** Object - The unit that this function will be applied to.
 * **faces:** Array - Array of the class names of the faces that the function will apply.
 * * **0.** String - Class names of the faces that the function will apply.
-### Return
+
+**Return**
+
 Nothing
-### Examples
+
+**Examples**
+
 ```sqf
 [player, ["PersianHead_A3_04_a", "PersianHead_A3_04_l", "PersianHead_A3_04_sa"]] call AET_common_fnc_setFaces;
 ```
@@ -130,17 +177,23 @@ if (player in _listOfPlayers_2) then {
 };
 ```
 ## Validating Objects
-### Description
+**Description**
 The function `HR_fnc_validateObjects` is used to validate if a given object exists to avoid getting a script error. The function is rather simple and it is meant to be used in combination with other functions simply to avoid the players getting script errors.
 
-### Syntax
+**Description**
+
 [objects] HR_fnc_validateObjects
-### Parameters
+**Parameters**
+
 * **objects:** Array- List of objects to be validated.
 * * **0.** String - Variable name of the object
-### Return
+
+**Return**
+
 Array - result of the validation, if an object is not found then it will be replaced with `ObjNull`.
-### Examples
+
+**Examples**
+
 ```sqf
 private _listOfPlayers = ["P_1", "P_2"] call HR_fnc_validateObjects;
 ```
