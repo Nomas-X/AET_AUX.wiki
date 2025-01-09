@@ -1,6 +1,6 @@
 ## Description
 This addon contains most functions or features that do not need their own addon. We will go over its functionality, and how it is utilized.
-{:.no_toc}
+
 ## GL Smoke Anti-Bounce
 This feature makes grenade launched smoke shells less bouncy, to enable it or disable it simply navigate to the addon options as shown in the picture below:
 ### Feature's Addon Options
