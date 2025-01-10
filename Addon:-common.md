@@ -149,7 +149,7 @@ The function `AET_common_fnc_setFaces` is used to force player faces to one of t
 
 * **unit:** Object - The unit that this function will be applied to.
 * **faces:** Array - Array of the class names of the faces that the function will apply.
-* * **0.** String - Class names of the faces that the function will apply.
+  * **0.** String - Class names of the faces that the function will apply.
 
 **Return**
 
@@ -186,7 +186,7 @@ The function `HR_fnc_validateObjects` is used to validate if a given object exis
 **Parameters**
 
 * **objects:** Array- List of objects to be validated.
-* * **0.** String - Variable name of the object
+  * **0.** String - Variable name of the object
 
 **Return**
 
