@@ -19,8 +19,10 @@ In the below picture you can see the list of addon options that this addon provi
   * **Disclaimer End:** Weapon safety will be turned on until the disclaimer ends.
   * **Time:** Weapon safety will be turned on until the chosen amount of time has passed since the safety was turned on.
   * **Distance:** Weapon safety will be turned on until the player has made it as far as the chosen distance from his spawn location.
-  **Time Based Safety Removal:** Sets the needed time to pass before safety is removed automatically if mode is set to Time.
-  **Distance Based Safety Removal (In Meters):** Sets the needed distance the player must be away from his spawn point before safety is removed automatically if mode is set to Distance.
+* **Time Based Safety Removal:** Sets the needed time to pass before safety is removed automatically if mode is set to Time.
+* **Distance Based Safety Removal (In Meters):** Sets the needed distance the player must be away from his spawn point before safety is removed automatically if mode is set to Distance.
 
-## Custom Disclaimer or Intro
-TBA
+## Custom Disclaimer / Intro
+To run a custom disclaimer or intro after the standard disclaimer run the following script in `initPlayerLocal.sqf`:
+
+## Custom Safety Removal
