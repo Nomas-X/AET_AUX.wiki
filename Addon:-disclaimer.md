@@ -19,7 +19,7 @@ In the below picture you can see the list of addon options that this addon provi
 * **Disclaimer Text:** Sets the disclaimer text. The string is used with the cutText command in the disclaimer.
 * **Disclaimer Sponsor Logo:** Sets the sponsor's logo. The string used with the cutText command in the disclaimer to show the sponsor logo.
 * **Custom Intro File Path:** Sets the file path used to call your script within the disclaimer. Safety, removal of black screen and more is all already handled, this is done to allow you to add your own text, images, or more. The file will be executed in a scheduled environment.
-* **Disable Weapon safety Based On:** Controls the mode the safety is handled with if any:
+* **Disable Weapon Safety Based On:** Controls the mode the safety is handled with if any:
   * **No Safety:** Weapon safety will not be turned on.
   * **Disclaimer End:** Weapon safety will be turned on until the disclaimer ends.
   * **Time:** Weapon safety will be turned on until the chosen amount of time has passed since mission start.
@@ -42,3 +42,7 @@ You are able to hook onto the disclaimer by a CBA event handler to run any scrip
 ```
 
 ## Custom Safety Removal
+If you would like to disable safety after you have set the CBA setting `Disable Weapon Safety Based On` to `Custom` then simply run the following code locally on the player you wish to disable the weapon safety off:
+```sqf
+[false] call AET_disclaimer_fnc_handlesafety;
+```
