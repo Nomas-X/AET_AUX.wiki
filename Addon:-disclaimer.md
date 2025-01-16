@@ -9,7 +9,7 @@ When a player joins the server he will be checked to determine if he has already
 ## Addon Options
 In the below picture you can see the list of addon options that this addon provides:
 
-![Addon Options 1](https://github.com/user-attachments/assets/a753f5a1-497b-44c3-966a-ad1c989c709b)
+![Addon Options 1](https://github.com/user-attachments/assets/158998fa-8087-44ff-b359-0dacbe368749)
 
 ![Addon Options 2](https://github.com/user-attachments/assets/7ce64a8f-098a-4faa-934a-dc7a3b092520)
 
