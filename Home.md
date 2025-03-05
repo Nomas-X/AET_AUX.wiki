@@ -6,7 +6,7 @@ This mod contains the following addons:
 - ### [`disclaimer`](https://github.com/Nomas-X/AET_AUX/wiki/Addon:-disclaimer)
 - ### [`discord_rich_presence`](https://github.com/Nomas-X/AET_AUX/wiki/Addon:-discord_rich_presence)
 - ### [`loadout_handler`](https://github.com/Nomas-X/AET_AUX/wiki/Addon:-loadout_handler)
-- ### [`main`]()
+- ### [`main`](https://github.com/Nomas-X/AET_AUX/wiki/Addon:-main)
 - ### [`sog_modifications`]()
 - ### [`start_in_vehicle`]()
 - ### [`trigger_marker`]()
