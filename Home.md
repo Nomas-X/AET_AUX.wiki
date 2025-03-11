@@ -1,5 +1,5 @@
 # AET User Guide
-In this wiki we will go over each addon, what it offers, how it can be utilized.
+In this wiki we will go over each addon that is managed by AET, what it offers, how it can be utilized.
 
 This mod contains the following addons:
 - ### [`common`](https://github.com/Nomas-X/AET_AUX/wiki/Addon:-common)
@@ -12,3 +12,5 @@ This mod contains the following addons:
 - ### [`trigger_marker`]()
 
 Click on any of them to be taken to the addon's dedicated wiki page.
+
+Other addons that are not included in here are not managed by AET and instead only included for ease of use.
