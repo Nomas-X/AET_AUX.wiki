@@ -16,9 +16,9 @@ Below are the details of the settings the module provides:
   * **Groups of synchronized objects:** Any unit in the group of the synchronized unit will be affected by the module.
   * **Objects in synchronized triggers:** Any unit in the trigger synchronized to the module will be affected.
 
-* **Move Into (vehicle):** The vehicle that the units will be moved into. Expected data type is a variable name of the vehicle is expected.
+* **Move Into (vehicle):** The vehicle that the units will be moved into. Expected data type is a variable name of the vehicle.
 
-* **Move To (backup LZ):** The optional backup LZ that theunits will be moved to if the vehicle is full or no longer available. Expected data type is a variable name of the LZ marker, an ASL position array, or empty.
+* **Move To (backup LZ):** The optional backup LZ that the units will be moved to if the vehicle is full or no longer available. Expected data type is a variable name of the LZ marker, an ASL position array, or empty.
 
 * **Use cargo seats (vehicle):** Should units be moved into cargo seats?
 
