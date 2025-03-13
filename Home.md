@@ -8,7 +8,7 @@ This mod contains the following addons:
 - ### [`loadout_handler`](https://github.com/Nomas-X/AET_AUX/wiki/Addon:-loadout_handler)
 - ### [`main`](https://github.com/Nomas-X/AET_AUX/wiki/Addon:-main)
 - ### [`sog_modifications`](https://github.com/Nomas-X/AET_AUX/wiki/Addon:-sog_modifications)
-- ### [`start_in_vehicle`]()
+- ### [`start_in_vehicle`](https://github.com/Nomas-X/AET_AUX/wiki/Addon:-start_in_vehicle)
 - ### [`trigger_marker`]()
 
 Click on any of them to be taken to the addon's dedicated wiki page.
