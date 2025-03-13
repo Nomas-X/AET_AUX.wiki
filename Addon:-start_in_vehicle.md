@@ -2,7 +2,7 @@
 This addon handles starting players in a vehicle through the editor while handling join in progress, the addon's feature can also be used at any point through out the mission. We will go over its functionality, and how it is utilized.
 
 ## How It Works
-When a module is activated all units that meet the `Apply (units)` setting in the module will be moved to the designated vehicle set in the `Move Into (vehicle), if the vehicle is full, destroyed, or does not exist then the unit will be moved to the alternate position set in the `Move To (backup LZ)` setting . Additionally you can call the function manually if the need arises.
+When a module is activated all units that meet the `Apply (units)` setting in the module will be moved to the designated vehicle set in the `Move Into (vehicle)`, if the vehicle is full, destroyed, or does not exist then the unit will be moved to the alternate position set in the `Move To (backup LZ)` setting . Additionally you can call the function manually if the need arises.
 
 ## Module Settings
 In the picture below you can see the list of settings the module provides:
