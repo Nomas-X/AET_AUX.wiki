@@ -15,13 +15,13 @@ This feature allows the logged in admin or anyone based on the setting to run a 
 
 ![Compare Addon Options](https://github.com/user-attachments/assets/de8f076f-25da-49b5-928e-ca86a0ef00b7)
 
-**Compare Addon Options Action**
+**Compare Addon Options Request**
 
-![Compare Addon Options Action](https://github.com/user-attachments/assets/c3fca2c6-a4fc-4444-acbe-61807f7e2fb6)
+![Compare Addon Options Request](https://github.com/user-attachments/assets/e3b0395f-4b57-4642-802e-dd0cd69f5a70)
 
 **Compare Addon Options Result**
 
-![Compare Addon Options Result](https://github.com/user-attachments/assets/f56400f4-779f-407c-a9c4-d1cc134c8cbb)
+![Compare Addon Options Result](https://github.com/user-attachments/assets/c460e4c2-0e1c-49c1-b60f-51764c965c5e)
 
 ## Dynamic Groups
 This feature allows the enabling and disabling of the Arma 3 dynamic groups menu, also known as the U menu or squad menu.
