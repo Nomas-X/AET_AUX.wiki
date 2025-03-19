@@ -11,7 +11,7 @@ In the picture below you can see the list of settings the module provides:
 
 Below are the details of the settings the module provides:
 
-* **Apply to (units):**
+* **Apply to (units):** Controls the units that will be affected by the module.
   * **Synchronized objects only:** Only the synchronized units will be affected by the module. 
   * **Groups of synchronized objects:** Any unit in the group of the synchronized unit will be affected by the module.
   * **Objects in synchronized triggers:** Any unit in the trigger synchronized to the module will be affected.
