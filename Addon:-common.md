@@ -65,9 +65,10 @@ Nothing
 
 The function `AET_common_fnc_enableLayerAI` is used to enable certain AI behaviors for all units in a layer. The function has a similar effect to the [enableAI](https://community.bistudio.com/wiki/enableAI) command, the key differences being is that the function executes the command on every unit in the layer on all connected clients in case the unit changes locality which can happen when headless clients are in use. Ensure that the function is called on the server.
 
-**Description**
+**Syntax**
 
 [layerName, AIfeature] AET_common_fnc_enableLayerAI
+
 **Parameters**
 
 * **layerName:** String - Exact name of the layer that contains the AI units.
@@ -87,6 +88,7 @@ Nothing
 ```
 ## Locking AI seats
 **Description**
+
 The function `AET_common_fnc_lockAISeats` is used to change the lock state of seats occupied by AI in a given vehicle. The function has a similar effect to the [lockDriver](https://community.bistudio.com/wiki/lockDriver), [lockCargo](https://community.bistudio.com/wiki/lockCargo), [lockTurret](https://community.bistudio.com/wiki/lockTurret) commands.
 
 **Syntax**
@@ -111,9 +113,11 @@ Nothing
 [AET_MBT_1, false] call AET_common_fnc_lockAISeats;
 ```
 ## Guided Airstrike
+**Description**
+
 The function `HR_fnc_LGAirstrike` is used to airstrike a given list of targets, dropping one laser guided bomb of the chosen type at each of them.
 
-**Description**
+**Syntax**
 
 [targets, bombType, side, trackTarget, egress, planeType] HR_fnc_LGAirstrike
 
@@ -140,11 +144,13 @@ Nothing
 ```
 ## Setting player faces
 **Description**
+
 The function `AET_common_fnc_setFaces` is used to force player faces to one of the provided options. If the player profile face is not in the list of provided faces then a face from the provided list will be picked at random and assigned to the player. This face will remain even after a respawn. The function has a similar effect to the [setFace](https://community.bistudio.com/wiki/setFace) commands. Ensure that the function is called in the `onPlayerRespawn.sqf` file unless you have a different special use for it and know what you're doing.
 
-**Description**
+**Syntax**
 
 [unit, faces] AET_common_fnc_setFaces
+
 **Parameters**
 
 * **unit:** Object - The unit that this function will be applied to.
@@ -178,11 +184,13 @@ if (player in _listOfPlayers_2) then {
 ```
 ## Validating Objects
 **Description**
+
 The function `HR_fnc_validateObjects` is used to validate if a given object exists to avoid getting a script error. The function is rather simple and it is meant to be used in combination with other functions simply to avoid the players getting script errors.
 
-**Description**
+**Syntax**
 
 [objects] HR_fnc_validateObjects
+
 **Parameters**
 
 * **objects:** Array- List of objects to be validated.
