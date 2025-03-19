@@ -66,7 +66,7 @@ Arguments:
 */
 
 [
-    QGVAR(EH_request),
+    "AET_start_in_vehicle_EH_request",
     [
         player,
         [
