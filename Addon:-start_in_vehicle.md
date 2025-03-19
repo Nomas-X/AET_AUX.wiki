@@ -43,36 +43,40 @@ Below are the details of the settings the module provides:
 Run the following function locally on the machine of the unit that should be affected:
 ```sqf
 /*
+/*
 Arguments:
-    0. <Object> Unit to be added to the queue.
+    0. <String> Type of event to publish.
 
-     1. <Array>
-         1.1. <Object> Vehicle that the unit will be moved into.
- 
-         1.2. <Array> or <Boolean> Position of the location the player will be teleported to incase it was not possible to move him into the vehicle or if the value is boolean then the player will not be teleported anywhere in that case.
- 
-         1.3. <Boolean> Use cargo seats
- 
-         1.4. <Boolean> Use commander seat
- 
-         1.5. <Boolean> Use gunner seats
- 
-         1.6. <Boolean> Use driver seat
-        
-        1.7. <String> The module deletion condition. Unused in this function.
+    1. <Any> Parameters to pass to the event handlers.
+
+        1.0. <Object> Unit to be added to the queue.
+
+        1.1. <Array>
+            1.1.0. <Object> Vehicle that the unit will be moved into.
+    
+            1.1.1. <Array> or <Boolean> Position of the location the player will be teleported to incase it was not possible to move him into the vehicle or if the value is boolean then the player will not be teleported anywhere in that case.
+    
+            1.1.2. <Boolean> Use cargo seats.
+    
+            1.1.3. <Boolean> Use commander seat.
+    
+            1.1.4. <Boolean> Use gunner seats.
+    
+            1.1.5. <Boolean> Use driver seat.
 */
 
 [
-    player,
+    QGVAR(EH_request),
     [
-        AET_HELI_1,
-        [0,0,0],
-        true,
-        false,
-        true,
-        false,
-        false,
-        ""
+        player,
+        [
+            AET_HELI_1,
+            [0,0,0],
+            true,
+            true,
+            true,
+            false
+        ]
     ]
-] call AET_start_in_vehicle_fnc_request_add;
+] call CBA_fnc_serverEvent;
 ```
