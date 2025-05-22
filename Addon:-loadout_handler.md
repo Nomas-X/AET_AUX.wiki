@@ -22,9 +22,13 @@ The inventory part handles items that will be added to the player's uniform. If 
 ## Addon Options
 In the below picture you can see the list of addon options that this addon provides:
 
-![Addon Options 1](https://github.com/user-attachments/assets/ba42b848-2855-4f3d-adf6-9de630bb7639)
+![Addon Options 1](https://github.com/user-attachments/assets/1446673b-d845-443d-8bfd-4aee896345bd)
 
-![Addon Options 2](https://github.com/user-attachments/assets/ab054131-edbd-4c4d-9e7f-fb98f737da01)
+![Addon Options 2](https://github.com/user-attachments/assets/4056db71-fd8d-4db5-a2fe-876f109ba8c6)
+
+![Addon Options 3](https://github.com/user-attachments/assets/9c0434ce-c03c-4399-8403-39af0feb1d70)
+
+![Addon Options 4](https://github.com/user-attachments/assets/a469e306-e1f9-4851-bec5-566539f39a50)
 
 * **Enable Loadout Handler:** Controls if the loadout handler addon is enabled.
 * **Enable On Respawn:** Controls if the loadout handler runs on respawn.
@@ -44,5 +48,16 @@ In the below picture you can see the list of addon options that this addon provi
   * **GPS Class Name:** The class name of the GPS item that will be given to the player if they have no GPS item.
   * **Compasses For Everyone:** Controls if all players should have compasses.
   * **Compass Class Name:** The class name of the compass item that will be given to the player if they have no compass item.
-* **Inventory Handling**
-  * **Uniform Equipment To Add:** Contains an array of the items that will be added to the player's uniform inventory.
+* **General Inventory Handling**
+  * **Uniform Equipment To Add:** The provided array of item class names and numbers is what will be used to add to the player's uniform post initialization. The uniform's space will be increased to accommodate the addition of all new items. This space increase will be special to the worn uniform item only, and will not be applied if a new uniform is used.
+  * **Vest Equipment To Add:** The provided array of item class names and numbers is what will be used to add to the player's vest post initialization. The vest's space will be increased to accommodate the addition of all new items. This space increase will be special to the worn vest item only, and will not be applied if a new vest is used.
+  * **Backpack Equipment To Add:** The provided array of item class names and numbers is what will be used to add to the player's Backpack post initialization. The Backpack's space will be increased to accommodate the addition of all new items. This space increase will be special to the worn Backpack item only, and will not be applied if a new Backpack is used.
+* **Other**
+  * **Allow Overfill On Container Switch (ACE Arsenal):** If enabled the player's container (uniform, vest, backpack) in the arsenal will have its space increased when switching from a larger container to a smaller container to fit all items currently in the container.
+* **Trait Based Inventory Handling**
+  * **Medic Equipment To Add:** The provided array of item classmates and numbers is what will be used to add to any medic's loadout post initialization. The container's (decided by "Medic Loadout Container" CBA setting) space will be increased to accommodate the addition of all new items. This space increase will be special to the worn container item only, and will not be applied if a new container is used.
+  * **Engineer Equipment To Add:** The provided array of item class names and numbers is what will be used to add to any engineer's loadout post initialization. The container's (decided by "Engineer Loadout Container" CBA setting) space will be increased to accommodate the addition of all new items. This space increase will be special to the worn container item only, and will not be applied if a new container is used.
+  * **Explosive Specialist Equipment To Add:** The provided array of item class names and numbers is what will be used to add to any explosive specialist's loadout post initialization. The container's (decided by "Explosive Specialist Loadout Container" CBA setting) space will be increased to accommodate the addition of all new items. This space increase will be special to the worn container item only, and will not be applied if a new container is used.
+  * **Medic Loadout Container:** The medic's equipment / loadout based on the "Medic Equipment To Add" CBA setting will added to the chosen container.
+  * **Engineer Loadout Container:** The engineer's equipment / loadout based on the "Engineer Equipment To Add" CBA setting will added to the chosen container.
+  * **Explosive Specialist Loadout Container:** The explosive specialist's equipment / loadout based on the "Explosive Specialist Equipment To Add" CBA setting will added to the chosen container.
