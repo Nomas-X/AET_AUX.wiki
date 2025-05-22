@@ -70,3 +70,28 @@ In the below picture you can see the list of addon options that this addon provi
     *  **Uniform:** The explosive specialist's loadout will be placed inside the uniform.
     *  **Vest:** The explosive specialist's loadout will be placed inside the vest.
     *  **Backpack:** The explosive specialist's loadout will be placed inside the backpack.
+
+## Excluding Units
+If you would like to exclude certain units from the loadout handler or a part of it then simply run the code below locally on the unit's side:
+### Basic Equipment Exclusion
+```sqf
+player setVariable ["AET_loadout_handler_excludeBasicEquipment", true, true];
+```
+### General Inventory Handling Exclusion
+```sqf
+// Exclude Uniform Loadout
+player setVariable ["AET_loadout_handler_excludeUniformEquipment", true, true];
+// Exclude Vest Loadout
+player setVariable ["AET_loadout_handler_excludeVestEquipment", true, true];
+// Exclude Backpack Loadout
+player setVariable ["AET_loadout_handler_excludeBackpackEquipment", true, true];
+```
+### Trait Based Inventory Handling Exclusion
+```sqf
+// Exclude Medic Loadout
+player setVariable ["AET_loadout_handler_excludeMedicEquipment", true, true];
+// Exclude Engineer Loadout
+player setVariable ["AET_loadout_handler_excludeEngineerEquipment", true, true];
+// Exclude Explosive Specialist Loadout
+player setVariable ["AET_loadout_handler_excludeExplosiveSpecialistEquipment", true, true];
+```
