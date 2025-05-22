@@ -43,7 +43,6 @@ Below are the details of the settings the module provides:
 Run the following function locally on the machine of the unit that should be affected:
 ```sqf
 /*
-/*
 Arguments:
     0. <String> Type of event to publish.
 
