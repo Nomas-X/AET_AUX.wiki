@@ -59,5 +59,14 @@ In the below picture you can see the list of addon options that this addon provi
   * **Engineer Equipment To Add:** The provided array of item class names and numbers is what will be used to add to any engineer's loadout post initialization. The container's (decided by "Engineer Loadout Container" CBA setting) space will be increased to accommodate the addition of all new items. This space increase will be special to the worn container item only, and will not be applied if a new container is used.
   * **Explosive Specialist Equipment To Add:** The provided array of item class names and numbers is what will be used to add to any explosive specialist's loadout post initialization. The container's (decided by "Explosive Specialist Loadout Container" CBA setting) space will be increased to accommodate the addition of all new items. This space increase will be special to the worn container item only, and will not be applied if a new container is used.
   * **Medic Loadout Container:** The medic's equipment / loadout based on the "Medic Equipment To Add" CBA setting will added to the chosen container.
+    *  **Uniform:** The medic's loadout will be placed inside the uniform.
+    *  **Vest:** The medic's loadout will be placed inside the vest.
+    *  **Backpack:** The medic's loadout will be placed inside the backpack.
   * **Engineer Loadout Container:** The engineer's equipment / loadout based on the "Engineer Equipment To Add" CBA setting will added to the chosen container.
+    *  **Uniform:** The engineer's loadout will be placed inside the uniform.
+    *  **Vest:** The engineer's loadout will be placed inside the vest.
+    *  **Backpack:** The engineer's loadout will be placed inside the backpack.
   * **Explosive Specialist Loadout Container:** The explosive specialist's equipment / loadout based on the "Explosive Specialist Equipment To Add" CBA setting will added to the chosen container.
+    *  **Uniform:** The explosive specialist's loadout will be placed inside the uniform.
+    *  **Vest:** The explosive specialist's loadout will be placed inside the vest.
+    *  **Backpack:** The explosive specialist's loadout will be placed inside the backpack.
