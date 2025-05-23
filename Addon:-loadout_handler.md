@@ -95,3 +95,38 @@ player setVariable ["AET_loadout_handler_excludeEngineerEquipment", true, true];
 // Exclude Explosive Specialist Loadout
 player setVariable ["AET_loadout_handler_excludeExplosiveSpecialistEquipment", true, true];
 ```
+
+## Loadout Handling (Script)
+Run the following function locally to add items to a unit's container while ensuring there is enough space by increasing max load of the container if the initial space is not enough.
+```sqf
+/*
+Authors:
+	Redwan S. / Nomas
+
+Description:
+    This function is used to handle adding the items to a container and ensuring that there is enough space by increasing max load of the container if the initial space is not enough.
+
+Arguments:
+	0. <Object> The unit that items will be added to its container.
+
+	1. <Object> The container that items will be added to and max load of will be increase.
+
+	2. <String> The container that the item will be added to, can be "Uniform", "Vest", or "Backpack".
+
+	3. <Array> Contains arrays of the items to be added and the amount of each item.
+
+		3.0. <Array>
+		
+			3.0.0. <String> Class name of the item to be added.
+
+			3.0.1. <Number> Amount of the item to be added.
+Return Value:
+	<Nil>
+*/
+[
+	player,
+	uniformContainer player,
+	"Uniform",
+	[["ACE_EarPlugs", 1], ["ACE_elasticBandage", 10], ["HandGrenade", 3]]
+] call AET_loadout_handler_addItems;
+```
