@@ -2,22 +2,21 @@
 This addon handles all players' loadouts on join or respawn. We will go over its functionality, and how it is utilized.
 
 ## How It Works
-When a player joins the server the addon's event handlers will be added to him. The notifications are done based on the set up of the CBA settings while  the server logs all incidents regardless. Logging does include vehicle inflicted damage. Additionally AI units can be tracked to be able to tell who damaged a certain friendly AI unit. The below picture shows how the notification will look like based on if you are the instigator, the victim or an admin: 
+When a player joins the server or respawns, this addon automatically adjusts their loadout based on the configuration set in the CBA settings. It ensures that all players are equipped with the necessary basic items (like radios, maps, and compasses) and optional inventory gear depending on role and trait.
 
-When a player joins the server or respawns their loadout will be adjusted based on the addon's CBA settings. The addon can be split into 2 parts:
+The system is designed to respect what the mission maker places in the editor while filling in gaps where needed. It will not override existing items unless certain conditions are met (e.g., incompatible radios). This ensures that pre-configured loadouts remain intact while guaranteeing essential gear is always available.
+
+The loadout application is split into two main systems:
 
 ### Basic Equipment Handling
-The basic equipment part handles the items in the following slots:
-* Radio
-* Watch
-* Binoculars
-* Map
-* GPS
-* Compass
+Handles standard items such as radios, watches, binoculars, maps, GPS devices, and compasses. Only missing or invalid items are replaced or added, making this system a safeguard rather than a full overwrite.
 
-If there is an item already present in a slot, then the addon will not replace it unless it is a radio that is not TFAR compatible. This way the basic equipment portion acts as a fail safe while still allowing the mission maker to set things in the editor.
 ### Inventory Handling
-The inventory part handles items that will be added to the player's uniform. If a player's uniform does not have enough space for the items that will be added then the size of the uniform will be increased to allow the addition of all items specified in the CBA settings. The change to the uniform's container size only applies to the uniform the player is wearing, meaning selecting the same uniform in an arsenal will undo the size increase.
+Allows you to configure additional gear that gets placed into the player's uniform, vest, or backpack. If the container lacks sufficient capacity, the addon dynamically increases its storage size so all items fit properly. This size increase is temporary and only affects the current instance of the container—switching to a new uniform/vest/backpack resets it to default.
+
+The addon also supports trait-based loadouts. Specific gear can be assigned to medics, engineers, and explosive specialists, with full control over which container each trait’s items are placed into.
+
+All of these features can be toggled or adjusted through the CBA settings provided by the addon:
 
 ## Addon Options
 In the below picture you can see the list of addon options that this addon provides:
