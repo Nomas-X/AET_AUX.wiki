@@ -9,14 +9,15 @@ When a player joins the server he will be checked to determine if he has already
 ## Addon Options
 In the below picture you can see the list of addon options that this addon provides:
 
-![Addon Options 1](https://github.com/user-attachments/assets/158998fa-8087-44ff-b359-0dacbe368749)
+![Addon Options 1](https://github.com/user-attachments/assets/dc47496c-8b8f-47d1-975b-13f1949f03bf)
 
-![Addon Options 2](https://github.com/user-attachments/assets/7ce64a8f-098a-4faa-934a-dc7a3b092520)
+![Addon Options 2](https://github.com/user-attachments/assets/1117f185-edfa-4acc-bfb6-2ccfcd33339e)
 
 * **Disclaimer**
   * **Enable Disclaimer:** Controls if the disclaimer is shown.
   * **Enable Sponsor Logo:** Controls if the sponsor logo is shown during the disclaimer.
   * **Disable In Editor Preview:** Controls if the disclaimer is shown in the editor preview.
+  * **Disable For Admin:** Controls if the disclaimer is shown for the admin.
   * **Disclaimer Text:** Sets the disclaimer text. The string is used with the cutText command in the disclaimer.
   * **Disclaimer Sponsor Logo:** Sets the sponsor's logo. The string used with the cutText command in the disclaimer to show the sponsor logo.
   * **Custom Intro File Path:** Sets the file path used to call your script within the disclaimer. Safety, removal of black screen and more is all already handled, this is done to allow you to add your own text, images, or more. The file will be executed in a scheduled environment.
