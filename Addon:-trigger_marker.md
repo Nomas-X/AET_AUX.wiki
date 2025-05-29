@@ -25,7 +25,7 @@ In the below picture you can see the list of addon options that this addon provi
   * **Everyone:** Everyone will be able to use the mark action.
 
 ## Additional
-If you want to grant a specific unit to be able to use the trigger marker action without relying on rank the addon option setting you can assign it a flag using the following code:
+If you want to grant a specific unit to be able to use the trigger marker action without relying on the addon option setting, you can assign it a flag using the following code:
 ```sqf
 player setVariable ["AET_trigger_marker_alwaysAllowed", true, true];
 ```
