@@ -54,7 +54,7 @@ Nothing
 
 **Examples**
 ```sqf
-["Ambush Layer", "PATH"] call AET_common_fnc_disableAILayer;
+["Ambush Layer", "PATH"] call AET_common_fnc_disableLayerAI;
 ```
 ```sqf
 ["Layer 1", "TARGET"] call AET_common_fnc_disableLayerAI;
@@ -81,7 +81,7 @@ Nothing
 **Examples**
 
 ```sqf
-["Ambush Layer", "PATH"] call AET_common_fnc_enableAILayer;
+["Ambush Layer", "PATH"] call AET_common_fnc_enableLayerAI;
 ```
 ```sqf
 ["Layer 1", "TARGET"] call AET_common_fnc_enableLayerAI;
