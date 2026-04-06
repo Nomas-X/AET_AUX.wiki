@@ -11,7 +11,7 @@ This mod contains the following addons:
 - [`sog_modifications`](https://github.com/Nomas-X/AET_AUX/wiki/Addon:-sog_modifications)
 - [`start_in_vehicle`](https://github.com/Nomas-X/AET_AUX/wiki/Addon:-start_in_vehicle)
 - [`trigger_marker`](https://github.com/Nomas-X/AET_AUX/wiki/Addon:-trigger_marker)
-- [`optre_modifications`]()
+- [`optre_modifications`](https://github.com/Nomas-X/AET_AUX/wiki/Addon:-optre_modifications)
 - [`tcf_optre_fixes`]()
 
 Click on any of them to be taken to the addon's dedicated wiki page.
