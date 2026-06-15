@@ -126,6 +126,10 @@ Return Value:
 	player,
 	uniformContainer player,
 	"Uniform",
-	[["ACE_EarPlugs", 1], ["ACE_elasticBandage", 10], ["HandGrenade", 3]]
+	"[
+         	[""ACE_EarPlugs"", 1],
+		[""ACE_elasticBandage"", 10],
+		[""HandGrenade"", 3]
+	]"
 ] call AET_loadout_handler_fnc_addItems;
 ```
